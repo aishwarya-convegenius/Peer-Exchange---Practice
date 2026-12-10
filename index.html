@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="schema" content="AAI-E-MC2-S02-COMM01">
+<meta name="mapped-pc" content="PC 3.1 to 3.5">
+<title>Peer Exchange · Deep Practice in Your Arena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <div class="saa-header">
+    <div class="saa-brand">
+      <img src="assets/logo-mark.webp" alt="">
+      <span>SWIFT&nbsp;AI&nbsp;ACADEMY</span>
+    </div></div>
+
+  <main class="deck saa-card">
+    <div id="stage" class="stage">
+
+      <!-- 1 · Cover -->
+      <section class="page" data-id="cover" data-min="">
+        <div class="saa-eyebrow">Community Activity · 15 min · Practical</div>
+        <h1>Peer Exchange · Deep Practice in Your Arena</h1>
+        <p class="subtitle">Swap one checked output with a buddy. Test each other's verification. Then improve your own record.</p>
+        <figure class="hero"><img src="assets/hero-peer-exchange.svg" alt="Two partners swap a checked output and its record. Each reviews the other's."></figure>
+        <p class="need">You need: one buddy, one output from your lab with its verification record, and 15 minutes.</p>
+        <span class="schema">AAI-E-MC2-S02-COMM01 · PC 3.1 to 3.5</span>
+      </section>
+
+      <!-- 2 · Pair up -->
+      <section class="page" data-id="pair" data-min="1" hidden>
+        <div class="saa-eyebrow">Pair up · 1 min</div>
+        <h2>Pair up and set the rules.</h2>
+        <p>Each of you uses your own screen or paper. Both of you speak, review and revise.</p>
+        <ol class="plan" aria-label="Time plan, 15 minutes">
+          <li><b>3</b><span>Pair and prepare</span></li>
+          <li><b>3</b><span>Observe</span></li>
+          <li><b>4</b><span>Feedback</span></li>
+          <li><b>3</b><span>Revise</span></li>
+          <li><b>2</b><span>Close</span></li>
+        </ol>
+        <div class="fld"><span class="lab">I am</span>
+          <div class="pg" data-k="role" role="group">
+            <button type="button" class="pgb" data-v="A">Partner A</button>
+            <button type="button" class="pgb" data-v="B">Partner B</button>
+          </div>
+          <span class="help">Partner A gives feedback first. Then you swap.</span>
+        </div>
+        <div class="fld"><span class="lab">Before you share anything, tick all three.</span>
+          <label class="tick"><input type="checkbox" data-k="ticks.0"><span>I removed names, phone and ID numbers, addresses, bank details, marks and work secrets.</span></label>
+          <label class="tick"><input type="checkbox" data-k="ticks.1"><span>My output and figures are made up or general.</span></label>
+          <label class="tick"><input type="checkbox" data-k="ticks.2"><span>I will not write my partner's answers for them.</span></label>
+        </div>
+      </section>
+
+      <!-- 3 · My exchange sheet -->
+      <section class="page" data-id="prep" data-min="2" hidden>
+        <div class="saa-eyebrow">Prepare · 2 min</div>
+        <h2>Fill your exchange sheet.</h2>
+        <p>Take one output and its verification record from your lab. Keep it short and made up. A draft is not official advice.</p>
+        <div class="fld"><span class="lab">My arena</span><div data-tpl="arena" data-k="arena"></div></div>
+        <div class="fld"><span class="lab">My output is a</span><div data-tpl="types"></div></div>
+        <label class="fld"><span class="lab">What the output says, in one or two short lines</span>
+          <textarea class="pe-t" rows="2" maxlength="200" data-k="out" placeholder="Redacted. Made-up details only."></textarea></label>
+        <div class="tcard">
+          <div class="tcap">My verification record</div>
+          <label class="fld"><span class="lab">1 · The source I checked against</span><input class="pe-t" type="text" maxlength="120" data-k="src" placeholder="Name it. Say the edition or date."></label>
+          <label class="fld"><span class="lab">2 · What I compared with what</span><textarea class="pe-t" rows="2" maxlength="220" data-k="cmp" placeholder="I compared __ in the output with __ in the source."></textarea></label>
+          <label class="fld"><span class="lab">3 · The correction I made</span><input class="pe-t" type="text" maxlength="160" data-k="corr" placeholder="Or: none needed"></label>
+          <div class="fld"><span class="lab">Does the output have numbers, totals or dates?</span>
+            <div class="pg" data-k="hasNum" role="group">
+              <button type="button" class="pgb" data-v="yes">Yes</button>
+              <button type="button" class="pgb" data-v="no">No</button>
+            </div></div>
+          <label class="fld" data-show="num"><span class="lab">Numbers I worked out myself, not from the AI</span><input class="pe-t" type="text" maxlength="160" data-k="numChk" placeholder="My sum or count, and what it gave"></label>
+          <div class="fld"><span class="lab">4 · My final decision</span><div data-tpl="dec" data-k="dec"></div></div>
+        </div>
+      </section>
+
+      <!-- 4 · Observe -->
+      <section class="page" data-id="observe" data-min="2" hidden>
+        <div class="saa-eyebrow">Observe · 2 min</div>
+        <h2>Listen to your partner's record.</h2>
+        <p>Your partner reads their output and record aloud. Do not ask for their decision yet. Note what you hear in a few words. Then choose the decision you would reach.</p>
+        <p class="legend">Not sure? Ask: is the source named and current? Was something really compared? Were the numbers worked out without the AI?</p>
+        <div class="tcard">
+          <div class="tcap">What I heard</div>
+          <label class="fld"><span class="lab">Their output, in a few words</span><input class="pe-t" type="text" maxlength="120" data-k="partner.out" placeholder="What you heard"></label>
+          <label class="fld"><span class="lab">The source they named</span><input class="pe-t" type="text" maxlength="120" data-k="partner.src" placeholder="Name and edition or date, as they said it"></label>
+          <label class="fld"><span class="lab">What they compared</span><input class="pe-t" type="text" maxlength="160" data-k="partner.cmp" placeholder="Output line against source line"></label>
+          <div class="fld"><span class="lab">The decision I would reach from this</span><div data-tpl="dec" data-k="partner.dec"></div></div>
+        </div>
+      </section>
+
+      <!-- 5 · Compare -->
+      <section class="page" data-id="compare" data-min="1" hidden>
+        <div class="saa-eyebrow">Compare · 1 min</div>
+        <h2>Now compare.</h2>
+        <p>Your partner says their final decision. Tap the one you heard.</p>
+        <div class="tcard">
+          <div class="tcap">Their output · <span data-bind="partner.out" class="clip"></span></div>
+          <div class="fld"><span class="lab">The decision my partner said</span><div data-tpl="dec" data-k="heardDec"></div></div>
+          <p class="cmp-res" data-cmp="1"></p>
+        </div>
+      </section>
+
+      <!-- 6 · Give feedback -->
+      <section class="page" data-id="give" data-min="2" hidden>
+        <div class="saa-eyebrow"><span data-bind="round">Feedback</span> · 2 min</div>
+        <h2>Score the record. Give clear feedback.</h2>
+        <p>Use what you saw and heard. A clear, neat output is not proof. Look for evidence in the record.</p>
+        <div class="rubric" role="group">
+          <div class="cap">Peer rubric · what did you see or hear?</div>
+          <div data-tpl="rub" data-i="0"></div>
+          <div data-tpl="rub" data-i="1"></div>
+          <div data-tpl="rub" data-i="2"></div>
+          <div data-tpl="rub" data-i="3"></div>
+          <div data-tpl="rub" data-i="4"></div>
+          <div class="meter" id="meter" aria-live="polite"></div>
+        </div>
+        <div class="fld"><span class="lab">My strongest evidence is about</span>
+          <div class="pg" data-k="fb.ev" role="group">
+            <button type="button" class="pgb" data-v="source">The source</button>
+            <button type="button" class="pgb" data-v="comparison">The comparison</button>
+            <button type="button" class="pgb" data-v="numbers">The numbers</button>
+          </div></div>
+        <label class="fld"><span class="lab">One strength</span><input class="pe-t" type="text" maxlength="160" data-k="fb.strength" placeholder="I heard… / I saw…"></label>
+        <label class="fld"><span class="lab">One risk</span><input class="pe-t" type="text" maxlength="160" data-k="fb.risk" placeholder="I heard… / I saw…"></label>
+        <label class="fld"><span class="lab">One change to try</span><input class="pe-t" type="text" maxlength="160" data-k="fb.change" placeholder="You could… "></label>
+        <div class="frame"><div class="cap">If you disagree, say it kindly</div>
+          <p class="fr-t" data-fr="dis">I see this differently. I marked __ as __ because __. What do you think?</p>
+          <button type="button" class="util-btn" data-ins="dis" data-into="fb.risk">Add to my risk box</button></div>
+      </section>
+
+      <!-- 7 · Hear feedback -->
+      <section class="page" data-id="hear" data-min="2" hidden>
+        <div class="saa-eyebrow"><span data-bind="round">Feedback</span> · 2 min</div>
+        <h2>Write what you heard.</h2>
+        <p>Your partner reads their score for each check. Tap what they said. Then write the strength, risk and change in your own words. Do not argue yet.</p>
+        <div class="rubric" role="group">
+          <div class="cap">Their score for my record</div>
+          <div data-tpl="hrub" data-i="0"></div>
+          <div data-tpl="hrub" data-i="1"></div>
+          <div data-tpl="hrub" data-i="2"></div>
+          <div data-tpl="hrub" data-i="3"></div>
+          <div data-tpl="hrub" data-i="4"></div>
+        </div>
+        <label class="fld"><span class="lab">Strength I heard</span><input class="pe-t" type="text" maxlength="160" data-k="hear.strength"></label>
+        <label class="fld"><span class="lab">Risk I heard</span><input class="pe-t" type="text" maxlength="160" data-k="hear.risk"></label>
+        <label class="fld"><span class="lab">Change I heard</span><input class="pe-t" type="text" maxlength="160" data-k="hear.change"></label>
+      </section>
+
+      <!-- 8 · Respond to every flag -->
+      <section class="page" data-id="respond" data-min="1" hidden>
+        <div class="saa-eyebrow">Revise · 1 min</div>
+        <h2>Answer every flag.</h2>
+        <p>For each check that was not a full Yes, accept, reject or modify it. Write your reason.</p>
+        <p class="legend" id="resp-none" hidden>No checks were flagged. Move on, and say what you will keep.</p>
+        <div data-tpl="resp" data-i="0"></div>
+        <div data-tpl="resp" data-i="1"></div>
+        <div data-tpl="resp" data-i="2"></div>
+        <div data-tpl="resp" data-i="3"></div>
+        <div data-tpl="resp" data-i="4"></div>
+        <div class="frame"><div class="cap">A kind way to answer</div>
+          <p class="fr-t" data-fr="ans">Thank you. I accept / I will change / I keep my choice, because __.</p>
+          <p class="help">Type it in your own words. Do not leave blanks (__).</p></div>
+      </section>
+
+      <!-- 9 · Revise -->
+      <section class="page" data-id="revise" data-min="2" hidden>
+        <div class="saa-eyebrow">Revise · 2 min</div>
+        <h2>Improve your comparison line.</h2>
+        <p>Use the feedback. Rewrite what you compared, so a reader can repeat it. Keep both versions.</p>
+        <div class="ba"><div class="cap">Before</div><p data-bind="cmp" class="ba-t"></p></div>
+        <label class="fld"><span class="lab">After</span><textarea class="pe-t" rows="3" maxlength="300" data-k="after"></textarea></label>
+        <label class="fld"><span class="lab">What did you change, and why?</span><input class="pe-t" type="text" maxlength="160" data-k="changed"></label>
+      </section>
+
+      <!-- 10 · Close-out -->
+      <section class="page" data-id="close" data-min="2" hidden>
+        <div class="saa-eyebrow">Close · 2 min</div>
+        <h2>Keep your evidence.</h2>
+        <p>Download your record. It has your output line, the feedback you gave and got, and your before and after. It has no names.</p>
+        <div class="row-btns">
+          <button type="button" class="saa-btn-secondary" id="dl">Download my record</button>
+          <button type="button" class="saa-btn-secondary" id="cp">Copy as text</button>
+          <span id="cp-msg" class="help" role="status"></span>
+        </div>
+        <label class="tick"><input type="checkbox" data-k="checked"><span>I read my record. It has no private details.</span></label>
+        <div class="frame fac"><div class="cap">For the facilitator</div>
+          <label class="tick"><input type="checkbox" data-k="fac.0"><span>Both partners spoke, reviewed and revised.</span></label>
+          <label class="tick"><input type="checkbox" data-k="fac.1"><span>Both gave one strength, one risk and one change.</span></label>
+          <label class="tick"><input type="checkbox" data-k="fac.2"><span>Feedback was about the evidence, not the arena or the person.</span></label>
+          <label class="tick"><input type="checkbox" data-k="fac.3"><span>No private details were seen or shared.</span></label>
+          <label class="tick"><input type="checkbox" data-k="fac.4"><span>Each learner kept a before-and-after record.</span></label>
+          <label class="fld"><span class="lab">Note (optional)</span><input class="pe-t" type="text" maxlength="160" data-k="facNote"></label>
+        </div>
+      </section>
+
+      <!-- 11 · Done -->
+      <section class="page" data-id="done" data-min="" hidden>
+        <div class="saa-eyebrow">Done</div>
+        <h2>You tested a partner's verification and improved your own.</h2>
+        <div class="ba"><div class="cap">Before</div><p data-bind="cmp" class="ba-t"></p></div>
+        <div class="ba"><div class="cap">After</div><p data-bind="after" class="ba-t"></p></div>
+        <p class="help">Next time, write what you compared with what. Then a reader can repeat your check.</p>
+        <div class="row-btns"><button type="button" class="saa-btn-secondary" id="dl2">Download again</button></div>
+      </section>
+
+    </div>
+
+    <footer class="foot">
+      <div id="gate" class="gate" role="status" aria-live="polite"></div>
+      <div class="foot-row">
+        <button type="button" id="back" class="saa-btn-secondary">Back</button>
+        <div class="foot-mid"><div id="dots" class="saa-dots" aria-hidden="true"></div><span id="count" class="count"></span></div>
+        <button type="button" id="next" class="saa-btn-primary">Next</button>
+      </div>
+    </footer>
+  </main>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
